@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Radio Show: November 17 2026"
-date: 2026-11-16
+title: "Radio Show: December 6 2026"
+date: 2026-12-07
 categories: radio
 audio_url: "https://archive.org/download/2026-12-06-no-gall-no-glory/2026-12-06-NO-GALL-NO-GLORY-jim.mp3"
 audio_length: 286270172
